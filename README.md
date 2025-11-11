@@ -18,8 +18,13 @@
 | Folder | Content |
 |--------|---------|
 | /src   | Code (.ipynb) |
-| /data  | CSV Dataset |
 | /outputs | Predictions + Visualizations |
 
 ## ✅ Real World Applications
 Used in Banks, Trading firms, FinTech Risk Management, Customer support analytics.
+
+## Made By
+Dipshikha Kumari
+24MBMA72
+MBA(General)
+School of management Studies
